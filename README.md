@@ -1,16 +1,15 @@
-## Hi there 👋
+## About me
+- K70 Cybersecurity - HUST
+- no 1 claude glazer
+- valorant addict but sucks at the game
+- idk what to say
 
-<!--
-**exa1t/exa1t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+<img src="https://skillicons.dev/icons?i=cs,java,py,git" height="48" alt="C#, Java, Python, Git" /> <img src="assets/ollama.svg" height="48" alt="Ollama" /> <img src="assets/huggingface.svg" height="48" alt="Hugging Face" />
 
-Here are some ideas to get you started:
+## Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=exa1t&show_icons=true)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- GitHub: [@exa1t](https://github.com/exa1t)
+- Email: khanhgia125@gmail.com
