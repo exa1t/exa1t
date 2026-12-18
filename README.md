@@ -5,7 +5,7 @@
 - idk what to say
 
 ## Skills
-<img src="https://skillicons.dev/icons?i=cs,java,py,git" height="48" alt="C#, Java, Python, Git" /> <img src="assets/ollama.svg" height="48" alt="Ollama" /> <img src="assets/huggingface.svg" height="48" alt="Hugging Face" />
+<img src="https://skillicons.dev/icons?i=cs,java,py,git" height="48" alt="C#, Java, Python, Git" /> 
 
 ## Stats
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=exa1t&show_icons=true)
